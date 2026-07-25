@@ -26,6 +26,18 @@ This project fulfills the Web Development Internship assignment requirements by 
 
 ---
 
+## 📸 Screenshots
+
+| Section | Preview |
+|---------|---------|
+| Hero Section | ![Hero](screenshots/screenshots/01-hero-dashboard.png) |
+| Services | ![Services](screenshots/screenshots/02-services-section.png) |
+| About | ![About](screenshots/screenshots/03-about-section.png) |
+| Testimonials | ![Testimonials](screenshots/screenshots/04-testimonials-section.png) |
+| Pricing | ![Pricing](screenshots/screenshots/05-pricing-section.png) |
+| Contact | ![Contact](screenshots/screenshots/06-contact-section.png) |
+
+
 # 🛠 Tech Stack
 
 ### Frontend
