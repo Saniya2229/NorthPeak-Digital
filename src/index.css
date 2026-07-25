@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+  
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased overflow-x-hidden selection:bg-purple-500/30 selection:text-purple-200;
+  }
+}
+
+/* Custom Gradients & Hero Curve backdrop matching screenshot aesthetic */
+.hero-gradient-bg {
+  background: radial-gradient(125% 125% at 50% 10%, #0f0728 0%, #1e0c45 40%, #2e1065 70%, #090314 100%);
+}
+
+.hero-curve-mask {
+  border-bottom-left-radius: 50% 4vw;
+  border-bottom-right-radius: 50% 4vw;
+}
+
+.purple-glow-card {
+  background: rgba(30, 16, 60, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(112, 26, 239, 0.15);
+}
+
+.purple-glow-card:hover {
+  border-color: rgba(168, 85, 247, 0.45);
+  box-shadow: 0 12px 40px 0 rgba(147, 51, 234, 0.3);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #d8b4fe 50%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-purple-gradient {
+  background: linear-gradient(135deg, #e9d5ff 0%, #c084fc 50%, #9333ea 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #090314;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e1065;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b21a8;
+}
